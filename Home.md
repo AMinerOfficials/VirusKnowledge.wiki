@@ -22,7 +22,7 @@
 
 
 ## <h2 id="1">肺炎病毒概述</h2>
-* 内容来源：[新冠病毒](https://baike.baidu.com/item/%E5%86%A0%E7%8A%B6%E7%97%85%E6%AF%92/2247364?fr=aladdin), [流感病毒](https://baike.baidu.com/item/%E6%B5%81%E8%A1%8C%E6%80%A7%E6%84%9F%E5%86%92%E7%97%85%E6%AF%92?fromtitle=%E6%B5%81%E6%84%9F%E7%97%85%E6%AF%92&fromid=1522964), [“新冠”病毒与流感病毒的对比](https://www.baidu.com/s?wd=%E5%86%A0%E7%8A%B6%E7%97%85%E6%AF%92%E4%B8%8E%E6%B5%81%E6%84%9F%E7%97%85%E6%AF%92%E7%9A%84%E5%8C%BA%E5%88%AB&rsv_spt=1&rsv_iqid=0xfc7e647d0002406e&issp=1&f=3&rsv_bp=1&rsv_idx=2&ie=utf-8&rqlang=cn&tn=baiduhome_pg&rsv_enter=1&rsv_dl=ts_0&oq=%25E5%2586%25A0%25E7%258A%25B6%25E7%2597%2585%25E6%25AF%2592%25E5%2592%258C%25E6%25B5%2581%25E6%2584%259F%25E7%2597%2585%25E6%25AF%2592&rsv_t=c3c4bzTeTFLbrSwGbnMrSfHokZ6qtxoPLPyIcjZYPzD07G68j4FFVyYFEzWePTKChBI%2F&rsv_pq=fa04c87400039d5b&rsv_sug3=23&rsv_sug1=17&rsv_sug7=100&rsv_sug2=1&prefixsug=%25E5%2586%25A0%25E7%258A%25B6%25E7%2597%2585%25E6%25AF%2592%25E5%2592%258C%25E6%25B5%2581%25E6%2584%259F%25E7%2597%2585%25E6%25AF%2592&rsp=0&rsv_sug4=1004)
+* 内容来源：[新冠病毒](https://baike.baidu.com/item/%E5%86%A0%E7%8A%B6%E7%97%85%E6%AF%92/2247364?fr=aladdin), [流感病毒](https://baike.baidu.com/item/%E6%B5%81%E8%A1%8C%E6%80%A7%E6%84%9F%E5%86%92%E7%97%85%E6%AF%92?fromtitle=%E6%B5%81%E6%84%9F%E7%97%85%E6%AF%92&fromid=1522964), [“新冠”病毒与流感病毒的对比](https://new.qq.com/omn/20200212/20200212A0GLGA00)
 
 ### <h3 id="1.1">冠状病毒</h3>
 
