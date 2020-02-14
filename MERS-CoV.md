@@ -31,7 +31,7 @@
 - [重要新闻报道](#7)
 
 ## <h2 id="1">病毒基本信息</h2>
-* 内容来源：[百科](https://baike.baidu.com/item/MERS%E7%97%85%E6%AF%92/13685252?fr=aladdin)、[维基百科](https://en.wikipedia.org/wiki/Middle_East_respiratory_syndrome-related_coronavirus)
+* 内容来源：[百度百科](https://baike.baidu.com/item/MERS%E7%97%85%E6%AF%92/13685252?fr=aladdin)、[维基百科](https://en.wikipedia.org/wiki/Middle_East_respiratory_syndrome-related_coronavirus)
 
 |发现时间|基因溯源|中间宿主|潜伏期|易感季节|死亡率|
 |-|-|-|-|-|-|
