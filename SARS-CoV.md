@@ -81,14 +81,14 @@ SARS冠状病毒满足了科赫的假设，从而确认其为病原体。
 ### <h3 id="6.2">重大专利</h3>
 1. 双黄连对SARS具有治疗效果
 ZL专利号：03128724.7
-2. 苦胆草在制备抗肺纤维化药物中的应用，其特征在于苦胆草制成片剂、丸剂、或喷剂
-专利号ZL：03157129.8
-3. 一种用于治疗和/或缓解SARS的的组合物
-ZL专利号：03143211.5
-4. Compositions and methods for the treatment of severe acute respiratory syndrome (sars)
-WO2005020885A3
-5. Compositions against the sars coronavirus and its uses
-AT550037T
+2. [苦胆草抗肺纤维化的应用](http://pss-system.cnipa.gov.cn/sipopublicsearch/patentsearch/showViewList-jumpToView.shtml)
+专利号：CN100431572C
+3. [用于治疗和/或缓解SARS及类SARS综合症的组合物](http://pss-system.cnipa.gov.cn/sipopublicsearch/patentsearch/showViewList-jumpToView.shtml)
+专利号：CN1323707C
+4. [Compositions and methods for the treatment of severe acute respiratory syndrome (sars)](https://patents.google.com/patent/WO2005020885A2)
+WO2005020885A2
+5. [Compositions Against Sars-Coronavirus and Uses Thereof]()https://patents.google.com/patent/US20080014204
+US20080014204A1
 ## <h2 id="7">重要新闻报道</h2>
 1. 2003年3月12日，世界卫生组织发布费电全球预警
 2. 2003年4月15日科研机构完成sars的全基因组序列测定
