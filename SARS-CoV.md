@@ -71,39 +71,39 @@ SARS冠状病毒满足了科赫的假设，从而确认其为病原体。
 ### <h3 id="6.1">重要论文</h3>
 1. [Angiotensin-converting enzyme 2 is a functional receptor for the SARS coronavirus](https://www.aminer.cn/pub/53e9b8ccb7602d97044abc15/angiotensin-converting-enzyme-is-a-functional-receptor-for-the-sars-coronavirus)  
 发表时间：2003  
-论文摘要：冠状病毒(包括导致严重急性呼吸综合征(SARS)的冠状病毒)的峰值蛋白与细胞受体结合，介导目标细胞的感染。在此，我们鉴定了一种金属肽酶，血管紧张素转换酶2 (ACE2)，从SARS冠状病毒(SARS- cov)许可的Vero E6细胞中分离出来，它能有效地结合SARS- cov S蛋白的S1区域。我们发现，一种可溶形式的ACE2，但不是相关的酶ACE1，阻断了S1区域与Vero E6细胞的联系。转染ACE2而未转染人免疫缺陷病毒1受体的293T细胞与表达S蛋白的细胞形成多核合胞体。此外，SARS-CoV在转染ace2而非模拟转染293T细胞上有效复制。最后，抗ace2而非抗ace1抗体阻断了病毒在Vero E6细胞上的复制。我们的数据表明ACE2是SARS-CoV的功能受体。  
+**论文概要**：冠状病毒(包括导致严重急性呼吸综合征(SARS)的冠状病毒)的峰值蛋白与细胞受体结合，介导目标细胞的感染。在此，我们鉴定了一种金属肽酶，血管紧张素转换酶2 (ACE2)，从SARS冠状病毒(SARS- cov)许可的Vero E6细胞中分离出来，它能有效地结合SARS- cov S蛋白的S1区域。我们发现，一种可溶形式的ACE2，但不是相关的酶ACE1，阻断了S1区域与Vero E6细胞的联系。转染ACE2而未转染人免疫缺陷病毒1受体的293T细胞与表达S蛋白的细胞形成多核合胞体。此外，SARS-CoV在转染ace2而非模拟转染293T细胞上有效复制。最后，抗ace2而非抗ace1抗体阻断了病毒在Vero E6细胞上的复制。我们的数据表明ACE2是SARS-CoV的功能受体。  
 
 2. [Coronavirus Main Proteinase (3CLpro) Structure: Basis for Design of Anti-SARS Drugs](https://www.aminer.cn/pub/53e99bc6b7602d970246efa7/coronavirus-main-proteinase-clpro-structure-basis-for-design-of-anti-sars-drugs)  
 发表时间：2003年  
-论文摘要：一种新型冠状病毒已被确定为严重急性呼吸系统综合症(SARS)的病原体。病毒的主要蛋白酶(Mpro，也称为3CLpro)控制着冠状病毒复制复合体的活动，是一个有吸引力的治疗靶点。我们测定了人冠状病毒(229E株)Mpro和猪冠状病毒(TGEV) Mpro抑制剂复合物的晶体结构，并构建了SARS冠状病毒(SARS- cov) Mpro的同源模型。这些结构揭示了底物结合位点的显著保守性，这进一步得到了重组SARS-CoV Mpro介导的TGEV Mpro底物裂解的支持。分子模拟表明，现有的鼻病毒3Cpro抑制剂可能被修改，使它们对治疗SARS有用。  
+**论文概要**：一种新型冠状病毒已被确定为严重急性呼吸系统综合症(SARS)的病原体。病毒的主要蛋白酶(Mpro，也称为3CLpro)控制着冠状病毒复制复合体的活动，是一个有吸引力的治疗靶点。我们测定了人冠状病毒(229E株)Mpro和猪冠状病毒(TGEV) Mpro抑制剂复合物的晶体结构，并构建了SARS冠状病毒(SARS- cov) Mpro的同源模型。这些结构揭示了底物结合位点的显著保守性，这进一步得到了重组SARS-CoV Mpro介导的TGEV Mpro底物裂解的支持。分子模拟表明，现有的鼻病毒3Cpro抑制剂可能被修改，使它们对治疗SARS有用。  
 
 3. [Comparative full-length genome sequence analysis of 14 SARS coronavirus isolates and common mutations associated with putative origins of infection](https://www.aminer.cn/pub/53e9b51bb7602d97040504ce/comparative-full-length-genome-sequence-analysis-of-sars-coronavirus-isolates-and-common)  
 发表时间：2003年  
-论文摘要：尽管SARS疫情最近开始流行，但根据接触源、历史和地理，将世界范围内的SARS病毒分离株划分为若干组的遗传特征正在出现。这些特征可用于追踪感染源。此外，一种与穗蛋白S1区非保守性氨基酸变化相关的常见变异表明，免疫压力可能开始影响SARS病毒在人群中的进化。  
+**论文概要**：尽管SARS疫情最近开始流行，但根据接触源、历史和地理，将世界范围内的SARS病毒分离株划分为若干组的遗传特征正在出现。这些特征可用于追踪感染源。此外，一种与穗蛋白S1区非保守性氨基酸变化相关的常见变异表明，免疫压力可能开始影响SARS病毒在人群中的进化。  
 
 4. [An efficient method to make human monoclonal antibodies from memory B cells: potent neutralization of SARS coronavirus](https://www.aminer.cn/pub/53e9ae6fb7602d970388a19d/an-efficient-method-to-make-human-monoclonal-antibodies-from-memory-b-cells)  
 发表时间：2004年  
-论文摘要：被动血清疗法可以立即保护机体免受微生物感染，但目前还没有快速产生中和人体单克隆抗体的方法。我们开发了一种改进的人B细胞Epstein-Barr病毒转化方法。我们使用这种方法分析了一位从严重急性呼吸综合征冠状病毒(SARS-CoV)感染中恢复的患者的记忆库，并分离出针对不同病毒蛋白的单克隆抗体，包括35个具有10(-8)M到10(-11)M体外中和活性的抗体。在小鼠SARS-CoV感染模型中，这种抗体可以在体内起到保护作用。这些结果表明，对自然感染过程中筛选的中和抗体进行快速、有效的分离是可能的。  
+**论文概要**：被动血清疗法可以立即保护机体免受微生物感染，但目前还没有快速产生中和人体单克隆抗体的方法。我们开发了一种改进的人B细胞Epstein-Barr病毒转化方法。我们使用这种方法分析了一位从严重急性呼吸综合征冠状病毒(SARS-CoV)感染中恢复的患者的记忆库，并分离出针对不同病毒蛋白的单克隆抗体，包括35个具有10(-8)M到10(-11)M体外中和活性的抗体。在小鼠SARS-CoV感染模型中，这种抗体可以在体内起到保护作用。这些结果表明，对自然感染过程中筛选的中和抗体进行快速、有效的分离是可能的。  
 
 5. [Bats Are Natural Reservoirs of SARS-Like Coronaviruses](https://www.aminer.cn/pub/53e9a965b7602d97032bcc86/bats-are-natural-reservoirs-of-sars-like-coronaviruses)  
 发表时间：2005年  
-论文摘要：2002年至2003年，中国南方出现了严重急性呼吸系统综合症(SARS)。其病原体SARS冠状病毒(SARS- cov)的起源仍不清楚。在这里，我们报告说，蝙蝠是冠状病毒的自然宿主，与SARS爆发密切相关。这些病毒被称为类非典冠状病毒(SL-CoVs)，与从人类或果子狸身上分离出的非典冠状病毒相比，它们表现出更大的遗传变异。人类和果子狸分离出的SARS- cov在进化上属于SL-CoVs的范围，这表明导致SARS爆发的病毒是该冠状病毒群的一员。  
+**论文概要**：2002年至2003年，中国南方出现了严重急性呼吸系统综合症(SARS)。其病原体SARS冠状病毒(SARS- cov)的起源仍不清楚。在这里，我们报告说，蝙蝠是冠状病毒的自然宿主，与SARS爆发密切相关。这些病毒被称为类非典冠状病毒(SL-CoVs)，与从人类或果子狸身上分离出的非典冠状病毒相比，它们表现出更大的遗传变异。人类和果子狸分离出的SARS- cov在进化上属于SL-CoVs的范围，这表明导致SARS爆发的病毒是该冠状病毒群的一员。  
 
 6. [Unique and Conserved Features of Genome and Proteome of SARS-coronavirus, an Early Split-off From the Coronavirus Group 2 Lineage](https://www.aminer.cn/pub/53e9ad7cb7602d970376d3da/unique-and-conserved-features-of-genome-and-proteome-of-sars-coronavirus-an)  
 发表时间：2003年  
-论文摘要：利用最近发表的基因组序列预测新发现的严重急性呼吸综合征冠状病毒(SARS-CoV)的基因组组织和表达策略。我们确定了14个假定的开放阅读框，其中12个被预测来自8个嵌套的亚基因组mrna。这些mrna的合成在sars - cov感染细胞中被实验证实。4382-和7073个氨基酸残基的SARS-CoV复制酶聚合蛋白被两个病毒蛋白酶裂解为16个亚基(使SARS-CoV蛋白总数达到28个)。复制酶基因的系统发育分析显示，尽管有许多独特的特征，SARS-CoV与2组冠状病毒的关系最为密切。在2组冠状病毒中发现了细胞RNA处理酶的远端同源物，其中4个保守在SARS-CoV中。这些新发现的病毒酶为冠状病毒RNA的合成机制提供了一个全新的视角。此外，与前面描述的病毒酶一起，它们将成为旨在控制SARS-CoV进一步传播的抗病毒策略设计的重要靶点。  
+**论文概要**：利用最近发表的基因组序列预测新发现的严重急性呼吸综合征冠状病毒(SARS-CoV)的基因组组织和表达策略。我们确定了14个假定的开放阅读框，其中12个被预测来自8个嵌套的亚基因组mrna。这些mrna的合成在sars - cov感染细胞中被实验证实。4382-和7073个氨基酸残基的SARS-CoV复制酶聚合蛋白被两个病毒蛋白酶裂解为16个亚基(使SARS-CoV蛋白总数达到28个)。复制酶基因的系统发育分析显示，尽管有许多独特的特征，SARS-CoV与2组冠状病毒的关系最为密切。在2组冠状病毒中发现了细胞RNA处理酶的远端同源物，其中4个保守在SARS-CoV中。这些新发现的病毒酶为冠状病毒RNA的合成机制提供了一个全新的视角。此外，与前面描述的病毒酶一起，它们将成为旨在控制SARS-CoV进一步传播的抗病毒策略设计的重要靶点。  
 
 7. [Isolation and Characterization of Viruses Related to the SARS Coronavirus from Animals in Southern China](https://www.aminer.cn/pub/53e9af87b7602d97039cb3bb/isolation-and-characterization-of-viruses-related-to-the-sars-coronavirus-from-animals)  
 发表时间：2003年  
-论文摘要：一种新型冠状病毒(SCoV)是SARS的病原。类似scov的病毒是从中国广东一个活动物市场发现的喜马拉雅棕榈果子狸身上分离出来的。病毒感染的证据也在其他动物(包括一只浣熊犬，Nyctereutes procyonoides)和在同一市场工作的人身上发现。所有的动物分离物都保留了一个29核苷酸序列，这在大多数人类分离物中是没有的。在零售市场的小型活的野生哺乳动物中发现的scov样病毒表明了一种跨物种传播的途径，尽管自然宿主尚不清楚。  
+**论文概要**：一种新型冠状病毒(SCoV)是SARS的病原。类似scov的病毒是从中国广东一个活动物市场发现的喜马拉雅棕榈果子狸身上分离出来的。病毒感染的证据也在其他动物(包括一只浣熊犬，Nyctereutes procyonoides)和在同一市场工作的人身上发现。所有的动物分离物都保留了一个29核苷酸序列，这在大多数人类分离物中是没有的。在零售市场的小型活的野生哺乳动物中发现的scov样病毒表明了一种跨物种传播的途径，尽管自然宿主尚不清楚。  
 
 8. [Mechanisms and enzymes involved in SARS coronavirus genome expression](https://www.aminer.cn/pub/53e99894b7602d97020cfd07/mechanisms-and-enzymes-involved-in-sars-coronavirus-genome-expression)  
 发表时间：2003年  
-论文摘要：一种新型冠状病毒是目前SARS流行的病原体。冠状病毒是一种非常大的RNA病毒，它利用复杂的调控机制来表达自己的基因组。在此，我们测定了SARS冠状病毒(SARS- cov)的序列，分离出法兰克福1号，并对病毒基因组表达中涉及的关键RNA元件和蛋白功能进行了表征。重要的调控机制，如八种亚基因组信使rna的(不连续)合成、核糖体分框和翻译后蛋白水解处理等都得到了阐明。对三种SARS冠状病毒酶、解旋酶和两种半胱氨酸蛋白酶的活性进行了表征，这两种酶被认为在复制、转录和/或翻译后多蛋白处理中起关键作用。SARS冠状病毒关键复制酶的重组形式的可用性为在化合物库中识别候选抑制剂的高通量筛选方法铺平了道路。  
+**论文概要**：一种新型冠状病毒是目前SARS流行的病原体。冠状病毒是一种非常大的RNA病毒，它利用复杂的调控机制来表达自己的基因组。在此，我们测定了SARS冠状病毒(SARS- cov)的序列，分离出法兰克福1号，并对病毒基因组表达中涉及的关键RNA元件和蛋白功能进行了表征。重要的调控机制，如八种亚基因组信使rna的(不连续)合成、核糖体分框和翻译后蛋白水解处理等都得到了阐明。对三种SARS冠状病毒酶、解旋酶和两种半胱氨酸蛋白酶的活性进行了表征，这两种酶被认为在复制、转录和/或翻译后多蛋白处理中起关键作用。SARS冠状病毒关键复制酶的重组形式的可用性为在化合物库中识别候选抑制剂的高通量筛选方法铺平了道路。  
 
 9. [Molecular Evolution of the SARS Coronavirus During the Course of the SARS Epidemic in China](https://www.aminer.cn/pub/53e9be65b7602d9704b280b9/molecular-evolution-of-the-sars-coronavirus-during-the-course-of-the-sars)  
 发表时间：2004年  
-**论文摘要**：分析了61个SARS冠状病毒基因组序列，它们分别来自SARS流行的早期、中期和晚期，以及棕榈果子狸的两个病毒序列。每个阶段的基因型特征被发现，最早的基因型与动物sars样冠状病毒相似。在流行病开始和结束时，在Orf8区域都观察到大量的缺失。病毒基因组的中性突变率是恒定的，而编码序列的氨基酸取代率在流行过程中减慢。穗蛋白对正选择压力表现出最强的初始反应，随后是纯化选择和最终稳定。  
+**论文概要**：分析了61个SARS冠状病毒基因组序列，它们分别来自SARS流行的早期、中期和晚期，以及棕榈果子狸的两个病毒序列。每个阶段的基因型特征被发现，最早的基因型与动物sars样冠状病毒相似。在流行病开始和结束时，在Orf8区域都观察到大量的缺失。病毒基因组的中性突变率是恒定的，而编码序列的氨基酸取代率在流行过程中减慢。穗蛋白对正选择压力表现出最强的初始反应，随后是纯化选择和最终稳定。  
 
 ### <h3 id="6.2">重大专利</h3>
 1. [注射用双黄连在制备用于治疗严重急性呼吸道综合症的药物中的应用](http://pss-system.cnipa.gov.cn/sipopublicsearch/patentsearch/showViewList-jumpToView.shtml)  
