@@ -69,7 +69,10 @@ SARS冠状病毒满足了科赫的假设，从而确认其为病原体。
 汪健旗下的华大基因,汪建带领着华大基因，成为国内首个破译四株SARS病毒全基因组序列、全球首个公布SARS诊断试剂盒的机构。在那之后，华大基因又向社会捐赠了30万人份的试剂盒，价值超过亿元。
 ## <h2 id="6">学术突破</h2>
 ### <h3 id="6.1">重要论文</h3>
-1. [Angiotensin-converting enzyme 2 is a functional receptor for the SARS coronavirus](https://www.aminer.cn/pub/53e9b8ccb7602d97044abc15/angiotensin-converting-enzyme-is-a-functional-receptor-for-the-sars-coronavirus)
+1. [Angiotensin-converting enzyme 2 is a functional receptor for the SARS coronavirus](https://www.aminer.cn/pub/53e9b8ccb7602d97044abc15/angiotensin-converting-enzyme-is-a-functional-receptor-for-the-sars-coronavirus) 
+发表时间： 
+论文摘要： 
+
 2. [Coronavirus Main Proteinase (3CLpro) Structure: Basis for Design of Anti-SARS Drugs](https://www.aminer.cn/pub/53e99bc6b7602d970246efa7/coronavirus-main-proteinase-clpro-structure-basis-for-design-of-anti-sars-drugs)
 3. [Comparative full-length genome sequence analysis of 14 SARS coronavirus isolates and common mutations associated with putative origins of infection](https://www.aminer.cn/pub/53e9b51bb7602d97040504ce/comparative-full-length-genome-sequence-analysis-of-sars-coronavirus-isolates-and-common)
 4. [An efficient method to make human monoclonal antibodies from memory B cells: potent neutralization of SARS coronavirus](https://www.aminer.cn/pub/53e9ae6fb7602d970388a19d/an-efficient-method-to-make-human-monoclonal-antibodies-from-memory-b-cells)
