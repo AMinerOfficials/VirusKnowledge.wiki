@@ -103,7 +103,7 @@ SARS冠状病毒满足了科赫的假设，从而确认其为病原体。
 
 9. [Molecular Evolution of the SARS Coronavirus During the Course of the SARS Epidemic in China](https://www.aminer.cn/pub/53e9be65b7602d9704b280b9/molecular-evolution-of-the-sars-coronavirus-during-the-course-of-the-sars)  
 发表时间：2004年  
-论文摘要：分析了61个SARS冠状病毒基因组序列，它们分别来自SARS流行的早期、中期和晚期，以及棕榈果子狸的两个病毒序列。每个阶段的基因型特征被发现，最早的基因型与动物sars样冠状病毒相似。在流行病开始和结束时，在Orf8区域都观察到大量的缺失。病毒基因组的中性突变率是恒定的，而编码序列的氨基酸取代率在流行过程中减慢。穗蛋白对正选择压力表现出最强的初始反应，随后是纯化选择和最终稳定。  
+**论文摘要**：分析了61个SARS冠状病毒基因组序列，它们分别来自SARS流行的早期、中期和晚期，以及棕榈果子狸的两个病毒序列。每个阶段的基因型特征被发现，最早的基因型与动物sars样冠状病毒相似。在流行病开始和结束时，在Orf8区域都观察到大量的缺失。病毒基因组的中性突变率是恒定的，而编码序列的氨基酸取代率在流行过程中减慢。穗蛋白对正选择压力表现出最强的初始反应，随后是纯化选择和最终稳定。  
 
 ### <h3 id="6.2">重大专利</h3>
 1. [注射用双黄连在制备用于治疗严重急性呼吸道综合症的药物中的应用](http://pss-system.cnipa.gov.cn/sipopublicsearch/patentsearch/showViewList-jumpToView.shtml)  
