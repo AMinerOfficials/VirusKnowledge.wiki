@@ -69,15 +69,15 @@ SARS冠状病毒满足了科赫的假设，从而确认其为病原体。
 汪健旗下的华大基因,汪建带领着华大基因，成为国内首个破译四株SARS病毒全基因组序列、全球首个公布SARS诊断试剂盒的机构。在那之后，华大基因又向社会捐赠了30万人份的试剂盒，价值超过亿元。
 ## <h2 id="6">学术突破</h2>
 ### <h3 id="6.1">重要论文</h3>
-1. Angiotensin-converting enzyme 2 is a functional receptor for the SARS coronavirus
-2. Coronavirus Main Proteinase (3CLpro) Structure: Basis for Design of Anti-SARS Drugs
-3. Comparative full-length genome sequence analysis of 14 SARS coronavirus isolates and common mutations associated with putative origins of infection
-4. An efficient method to make human monoclonal antibodies from memory B cells: potent neutralization of SARS coronavirus,Technical Report Published: 11 July 2004
-5. Bats Are Natural Reservoirs of SARS-Like Coronaviruses
-6. Unique and Conserved Features of Genome and Proteome of SARS-coronavirus, an Early Split-off From the Coronavirus Group 2 Lineage
-7. Isolation and Characterization of Viruses Related to the SARS Coronavirus from Animals in Southern China
-8. Mechanisms and enzymes involved in SARS coronavirus genome expression
-9. Molecular Evolution of the SARS Coronavirus During the Course of the SARS Epidemic in China
+1. [Angiotensin-converting enzyme 2 is a functional receptor for the SARS coronavirus](https://www.aminer.cn/pub/53e9b8ccb7602d97044abc15/angiotensin-converting-enzyme-is-a-functional-receptor-for-the-sars-coronavirus)
+2. [Coronavirus Main Proteinase (3CLpro) Structure: Basis for Design of Anti-SARS Drugs](https://www.aminer.cn/pub/53e99bc6b7602d970246efa7/coronavirus-main-proteinase-clpro-structure-basis-for-design-of-anti-sars-drugs)
+3. [Comparative full-length genome sequence analysis of 14 SARS coronavirus isolates and common mutations associated with putative origins of infection](https://www.aminer.cn/pub/53e9b51bb7602d97040504ce/comparative-full-length-genome-sequence-analysis-of-sars-coronavirus-isolates-and-common)
+4. [An efficient method to make human monoclonal antibodies from memory B cells: potent neutralization of SARS coronavirus](https://www.aminer.cn/pub/53e9ae6fb7602d970388a19d/an-efficient-method-to-make-human-monoclonal-antibodies-from-memory-b-cells)
+5. [Bats Are Natural Reservoirs of SARS-Like Coronaviruses](https://www.aminer.cn/pub/53e9a965b7602d97032bcc86/bats-are-natural-reservoirs-of-sars-like-coronaviruses)
+6. [Unique and Conserved Features of Genome and Proteome of SARS-coronavirus, an Early Split-off From the Coronavirus Group 2 Lineage](https://www.aminer.cn/pub/53e9ad7cb7602d970376d3da/unique-and-conserved-features-of-genome-and-proteome-of-sars-coronavirus-an)
+7. [Isolation and Characterization of Viruses Related to the SARS Coronavirus from Animals in Southern China](https://www.aminer.cn/pub/53e9af87b7602d97039cb3bb/isolation-and-characterization-of-viruses-related-to-the-sars-coronavirus-from-animals)
+8. [Mechanisms and enzymes involved in SARS coronavirus genome expression](https://www.aminer.cn/pub/53e99894b7602d97020cfd07/mechanisms-and-enzymes-involved-in-sars-coronavirus-genome-expression)
+9. [Molecular Evolution of the SARS Coronavirus During the Course of the SARS Epidemic in China](https://www.aminer.cn/pub/53e9be65b7602d9704b280b9/molecular-evolution-of-the-sars-coronavirus-during-the-course-of-the-sars)
 ### <h3 id="6.2">重大专利</h3>
 1. [注射用双黄连在制备用于治疗严重急性呼吸道综合症的药物中的应用](http://pss-system.cnipa.gov.cn/sipopublicsearch/patentsearch/showViewList-jumpToView.shtml)  
 专利号：CN1159060C
@@ -90,8 +90,8 @@ Patent Number: WO2005020885A2
 5. [Compositions Against Sars-Coronavirus and Uses Thereof](https://patents.google.com/patent/US20080014204)  
 Patent Number: US20080014204A1
 ## <h2 id="7">重要新闻报道</h2>
-1. 2003年3月12日，世界卫生组织发布费电全球预警
-2. 2003年4月15日科研机构完成sars的全基因组序列测定
-3. 2003年5月疑似病例不在基本不再增长，北京新增降至个位数
-4. 2003年6月15日中国实现确诊病例、疑似病例0增长
-5. 2003年7月13日，全球患者、疑似患者不再增长
+1. 2003年3月12日  世界卫生组织发布费电全球预警
+2. 2003年4月15日  科研机构完成sars的全基因组序列测定
+3. 2003年5月  疑似病例不在基本不再增长，北京新增降至个位数
+4. 2003年6月15日  中国实现确诊病例、疑似病例0增长
+5. 2003年7月13日  全球患者、疑似患者不再增长
