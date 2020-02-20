@@ -90,16 +90,18 @@
 **论文概要**：中东呼吸综合征(MERS)是由一种新型冠状病毒(CoV)引起的一种新型人类疾病。关于MERS-CoV感染的临床资料很少。我们报告了47例MERS-CoV感染的流行病学、人口统计学、临床和实验室特征，确定了知识空白，并确定了研究重点。我们提取并分析了沙特阿拉伯2012年9月1日至2013年6月15日期间报告的散发、家庭、社区和卫生保健相关的MERS-CoV感染确诊病例的流行病学、人口统计学、临床和实验室数据。经实时RT-PCR证实为MERS-CoV。确定了47名经实验室确认患有MERS-CoV病的个体(46名成年人，1名儿童);男性36人(77%)(男女比例3·3:1)。28例死亡，病死率60%。病死率随年龄增长而上升。47例中只有2例以前是健康的;大多数患者(45人[96%])有潜在的共病性疾病，包括糖尿病(32人[68%])、高血压(16人[34%])、慢性心脏病(13人[28%])和慢性肾脏疾病(23人[49%])。常见症状为发热(46[98%])、发热伴寒颤或僵直(41[87%])、咳嗽(39[83%])、气短(34[72%])和肌痛(15[32%])。胃肠道症状也很常见，包括腹泻(12例[26%])、呕吐(10例[21%])和腹痛(8例[17%])。所有患者在胸片上均有异常表现，从轻微到广泛的单侧和双侧异常。实验室分析显示，乳酸脱氢酶(23[49%])和天冬氨酸氨基转移酶(7[15%])、血小板减少症(17[36%])和淋巴细胞减少症(16[34%])的浓度升高。由MERS-CoV引起的疾病具有广泛的临床表现，并与有医学合并症的住院患者的大量死亡有关。我们在流行病学、社区流行病学和临床感染和疾病谱方面的知识存在重大空白，急需对这些空白进行定义。  
 
 ### <h3 id="6.2">重大专利</h3>
-1. [Monoclonal antibody against spike protein of middle east respiratory syndrome coronavirus and uses therof](https://patents.google.com/patent/KR101895228B1/en?oq=KR101895228B1)  
-Patent Number: KR101895228B1
-2. [MERS-CoV vaccine](https://patents.google.com/patent/JP2016539946A/en?oq=JP2016539946A)  
-Patent Number: JP2016539946A
+1. [Monoclonal antibody against spike protein of middle east respiratory syndrome coronavirus and uses therof](http://www.wanfangdata.com.cn/details/detail.do?_type=patent&id=KR20170106836)  
+Patent Number: KR101895228B1  
+Abstract: The present invention relates to a monoclonal antibody to spike protein of Middle East respiratory syndrome coronavirus and a use thereof. More specifically, according to the present invention, 77-A5, 77-A6, 90-A3, 90-A9, 90-B2, 90-B7, 90-C4, 90-E5, 90-E6, 90-F1, and 90-F2 monoclonal antibodies have excellent bonding force to full-length spike protein of MERS-CoV and Si domain of the protein, and the 90-F1, 90-E5, 90-E6, 90-F2, 77-A5, and 77-A6 monoclonal antibodies have bonding force to an RBD antigen of MERS-CoV. Moreover, the 77-A5, 77-A6, 90-E5, 90-E6, 90-F1, and 90-F2 antibodies have a neutralizing capacity for MERS pseudo-virus and MERS-CoV, and 90-B2 and 90-B7 antibodies have a neutralizing capacity only for MERS-CoV. In addition, the monoclonal antibodies have a uniform monomer shape as well as having excellent stability, thereby being used for the treatment or diagnosis of MERS.
+
+2. [MERS-CoV Vaccine](http://www.wanfangdata.com.cn/details/detail.do?_type=patent&id=US201415039672)  
+Patent Number: US2017258893(A1)  
+Abstract: Disclosed herein is a vaccine comprising a Middle East Respiratory Syndrome coronavirus (MERS-CoV) antigen. The antigen can be a consensus antigen. The consensus antigen can be a consensus spike antigen. Also disclosed herein is a method of treating a subject in need thereof, by administering the vaccine to the subject.
+
 3. [THERAPIES, VACCINES, AND PREDICTIVE METHODS FOR MIDDLE EAST RESPIRATORY SYNDROME VIRUS (MERS CoV)](https://patents.google.com/patent/WO2015057966A2/en?oq=WO2015057966A2)  
-Patent Number: WO2015057966A2
-4. [Immunobiological agent and a method for use thereof for inducing specific immunity to the middle eastern respiratory syndrome virus (versions)](https://patents.google.com/patent/RU2709659C1/en?oq=RU2709659C1)  
-Patent Number: RU2709659C1
-5. [Compositions and methods for broad-spectrum antiviral therapy](https://patents.google.com/patent/TW201927293A/en?oq=TW201927293A)  
-Patent Number: TW201927293A
+Patent Number: WO2015057966A2  
+Abstract: The present invention provides an isolated or synthesized protein fragment or peptide comprising at least one peptide sequence that is at least 50％ homologous with at least one Replikin peptide sequence identified in a MERS CoV. The at least one peptide sequence may be at least 80％ homologous with at least one Replikin peptide sequence identified in a MERS CoV. The at least one peptide sequence may be at least 46％ homologous with at least one Replikin peptide sequence identified in a MERS CoV. The at least one peptide sequence may be at least 53％ homologous with at least one Replikin peptide sequence.
+
 ## <h2 id="7">重要新闻报道</h2>
 1. [复旦平均年龄仅30岁团队研发出抗MERS病毒抗体](http://news.china.com.cn/2015-06/25/content_35900983.htm)
 2. [MERS新疫苗拟2017年初投入临床试验](http://www.xinhuanet.com/world/2016-08/23/c_129250247.htm)
