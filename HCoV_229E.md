@@ -64,7 +64,7 @@ Hamre等用人胚肾细胞分离得到类似的病毒，并将其命名为HCoV-2
 发表时间：2003年  
 **论文概要**：截断的人冠状病毒HCoV-229E穗状糖蛋白含有氨基酸407至547，与纯化的可溶性病毒受体人氨基肽酶N (hAPN)结合。可溶性hAPN在37℃时可以中和HCoV-229E病毒粒子的感染性，但在4℃时则不能。因此，hAPN的结合可能会在37℃时触发病毒突刺蛋白的构象变化，从而促进病毒进入。  
 
-3. [Distant relatives of severe acute respiratory syndrome coronavirus and close relatives of human coronavirus 229E in bats, Ghana](https://www.aminer.cn/pub/53e9a52cb7602d9702e4d278/distant-relatives-of-severe-acute-respiratory-syndrome-coronavirus-and-close-relatives-of)
+3. [Distant relatives of severe acute respiratory syndrome coronavirus and close relatives of human coronavirus 229E in bats, Ghana](https://www.aminer.cn/pub/53e9a52cb7602d9702e4d278/distant-relatives-of-severe-acute-respiratory-syndrome-coronavirus-and-close-relatives-of)  
 发表年份：2009年  
 **论文概要**：我们在加纳测试了12种蝙蝠的冠状病毒(CoV) RNA。食虫蝙蝠的病毒流行率(n = 123)为9.76%。在212份来自Eidolon helvum果蝠的粪便样本中未检出CoV。叶鼻蝠按形态分为1组和2组cov。病毒浓度<或= 45000份/100毫克蝙蝠粪便。多样化的1组CoV与人类普通感冒病毒hCoV-229E有共同的祖先，但与hCoV-NL63没有共同的祖先，这对人类共同血统的假说提出了质疑。hCoV-229E和ghanatt - covgrp1的共同祖先大约出现在公元1686-1800年。加纳布特- covgrp2与类似严重急性呼吸综合征的CoV群有着共同的祖先(约2400年)。  
 
