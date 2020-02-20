@@ -68,9 +68,11 @@
 暂无（但有多种疫苗正在开发中）
 ## <h2 id="5">疫情转折点</h2>
 ### <h3 id="5.1">重大转折事件</h3>
-无重大转折，病毒人传人能力弱
+疫情期间无重大转折，病毒人传人能力弱
 ### <h3 id="5.2">杰出贡献团队</h3>
-惠州中心医院重症科全员投入救治首例MERS患者
+[惠州中心医院重症科全员投入救治首例MERS患者](http://www.huaxia.com/gdtb/gdyw/mttt/2015/06/4429623.html)  
+我国首例输入性中东呼吸综合征（MERS）确诊病例、韩国患者金某病情还在加重，6月1日起，省临床专家医院驻点协助指导治疗患者。
+
 ## <h2 id="6">学术突破</h2>
 ### <h3 id="6.1">重要论文</h3>
 1. [Middle East respiratory syndrome coronavirus in dromedary camels: an outbreak investigation](https://www.aminer.cn/pub/55a5fcc165cead59c8321d85/middle-east-respiratory-syndrome-coronavirus-in-dromedary-camels-an-outbreak-investigation)  
