@@ -103,13 +103,13 @@ Patent Number: WO2015057966A2
 Abstract: The present invention provides an isolated or synthesized protein fragment or peptide comprising at least one peptide sequence that is at least 50％ homologous with at least one Replikin peptide sequence identified in a MERS CoV. The at least one peptide sequence may be at least 80％ homologous with at least one Replikin peptide sequence identified in a MERS CoV. The at least one peptide sequence may be at least 46％ homologous with at least one Replikin peptide sequence identified in a MERS CoV. The at least one peptide sequence may be at least 53％ homologous with at least one Replikin peptide sequence.
 
 ## <h2 id="7">重要新闻报道</h2>
-1. `2015年6月25日`[复旦平均年龄仅30岁团队研发出抗MERS病毒抗体](http://news.china.com.cn/2015-06/25/content_35900983.htm)
+1. `2015年6月25日`[复旦平均年龄仅30岁团队研发出抗MERS病毒抗体](http://news.china.com.cn/2015-06/25/content_35900983.htm)  
 简述：姜世勃团队通过国际合作研发出来的MERS病毒抗体，被命名为m336。团队核心成员应天雷告诉记者，这种抗体经动物实验后，抗病毒表现良好，但尚未进入临床实验。
-2. ``[MERS新疫苗拟2017年初投入临床试验](http://www.xinhuanet.com/world/2016-08/23/c_129250247.htm)
+2. ``[MERS新疫苗拟2017年初投入临床试验](http://www.xinhuanet.com/world/2016-08/23/c_129250247.htm)  
 简述：虽然目前MERS病毒还没有完全适应人体，但在经过一定时间的进化充分适应人体后，也有可能通过人际传染扩散到全世界。目前正在加紧研制MERS疫苗，预计将在2017年年初投入临床试验。
-3. ``[美国研发出MERS病毒疫苗 动物实验效果良好](http://www.chinanews.com/gj/2015/07-30/7437077.shtml)
+3. ``[美国研发出MERS病毒疫苗 动物实验效果良好](http://www.chinanews.com/gj/2015/07-30/7437077.shtml)  
 简述：近日，美国研究人员开发了一种中东呼吸综合症(MERS)病毒疫苗，在动物实验中取得非常不错的效果。下一步，研究人员将确认该疫苗对人类的安全性和有效性。
-4. ``[MERS疫苗的首次人体试验开始](http://www.ithc.cn/m/marticle/342051.html)
+4. ``[MERS疫苗的首次人体试验开始](http://www.ithc.cn/m/marticle/342051.html)  
 简述：七十五名参与者将在马里兰州银泉市的WRAIR临床试验中心接受该疫苗。该疫苗(GLS-5300)由Inovio Pharmaceuticals和GeneOne Life Science Inc.共同开发。
-5. ``[复旦基础医学院陆路、姜世勃研究团队: 合作研发出具有广谱抗人冠状病毒活性的多肽类融合抑制剂](https://news.fudan.edu.cn/2019/1018/c1240a102192/page.htm)
+5. ``[复旦基础医学院陆路、姜世勃研究团队: 合作研发出具有广谱抗人冠状病毒活性的多肽类融合抑制剂](https://news.fudan.edu.cn/2019/1018/c1240a102192/page.htm)  
 简述：日前，复旦大学基础医学院研究员陆路、教授姜世勃研究团队与上海科技大学免疫化学研究所杨贝、IanA.Wilson研究团队合作，通过交叉运用多种不同的技术手段，研发出能够广谱抑制多种人冠状病毒(HCoV)感染的多肽类融合抑制剂EK1，揭示了其作用靶点和发挥功能的分子机制。该研究同时证明了冠状病毒(CoV)刺突蛋白的HR1区域是一个重要且保守的药物作用靶点，为后续抗 HCoVs 的广谱药物研发提供了理论基础和重要思路。
