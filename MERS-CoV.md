@@ -95,7 +95,7 @@ Patent Number: KR101895228B1
 Abstract: The present invention relates to a monoclonal antibody to spike protein of Middle East respiratory syndrome coronavirus and a use thereof. More specifically, according to the present invention, 77-A5, 77-A6, 90-A3, 90-A9, 90-B2, 90-B7, 90-C4, 90-E5, 90-E6, 90-F1, and 90-F2 monoclonal antibodies have excellent bonding force to full-length spike protein of MERS-CoV and Si domain of the protein, and the 90-F1, 90-E5, 90-E6, 90-F2, 77-A5, and 77-A6 monoclonal antibodies have bonding force to an RBD antigen of MERS-CoV. Moreover, the 77-A5, 77-A6, 90-E5, 90-E6, 90-F1, and 90-F2 antibodies have a neutralizing capacity for MERS pseudo-virus and MERS-CoV, and 90-B2 and 90-B7 antibodies have a neutralizing capacity only for MERS-CoV. In addition, the monoclonal antibodies have a uniform monomer shape as well as having excellent stability, thereby being used for the treatment or diagnosis of MERS.
 
 2. [MERS-CoV Vaccine](http://www.wanfangdata.com.cn/details/detail.do?_type=patent&id=US201415039672)  
-Patent Number: US2017258893(A1)  
+Patent Number: US2017258893A1  
 Abstract: Disclosed herein is a vaccine comprising a Middle East Respiratory Syndrome coronavirus (MERS-CoV) antigen. The antigen can be a consensus antigen. The consensus antigen can be a consensus spike antigen. Also disclosed herein is a method of treating a subject in need thereof, by administering the vaccine to the subject.
 
 3. [THERAPIES, VACCINES, AND PREDICTIVE METHODS FOR MIDDLE EAST RESPIRATORY SYNDROME VIRUS (MERS CoV)](https://patents.google.com/patent/WO2015057966A2/en?oq=WO2015057966A2)  
