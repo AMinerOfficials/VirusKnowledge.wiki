@@ -117,10 +117,10 @@ SARS冠状病毒满足了科赫的假设，从而确认其为病原体。
 摘要：本发明涉及一种组合物含有下列成分的组合物或提取物：杏仁5-15克，川朴5-15克，生薏仁5-30克，滑石10-30克，白通草10-30克，白叩10-20克，半夏5-15克，竹叶5-30克，茵陈10-30克，藿香10-20克，川贝5-30克，陈皮5-30克，白芷5-20克及生蒲黄5-30克，及其在治疗和/或缓解严重急性呼吸道综合症(SARS和/或也称为传染性非典型肺炎)及类SARS综合症中的用途。
 4. [Compositions and methods for the treatment of severe acute respiratory syndrome (sars)](http://xueshu.baidu.com/usercenter/paper/show?paperid=f2d50bada55d48892e73d7ef773f32cb&site=xueshu_se&hitarticle=1)  
 Patent Number: WO2005020885A2  
-abstract: The present invention provides compositions of binding molecules specifically binding to a coronavirus such as SARS-CoV and capable of neutralizing an infection caused by the virus. The compositions are suitable for diagnosing, preventing and/or treating a condition resulting from a coronavirus such as SARS-CoV.
+Abstract: The present invention provides compositions of binding molecules specifically binding to a coronavirus such as SARS-CoV and capable of neutralizing an infection caused by the virus. The compositions are suitable for diagnosing, preventing and/or treating a condition resulting from a coronavirus such as SARS-CoV.
 5. [Compositions Against Sars-Coronavirus and Uses Thereof](http://xueshu.baidu.com/usercenter/paper/show?paperid=5f420bab60dba94041bb02361c4ca4ae&site=xueshu_se&hitarticle=1)  
 Patent Number: US20080014204A1  
-abstract: The present invention provides design and synthesis of oligomeric compounds and compositions that can be administered to reduce the activity of SARS virus in vivo or in vitro, to prevent or treat SARS virus-associated disease, to detect AARS virus, and to diagnose SARS virus-associated diseases.
+Abstract: The present invention provides design and synthesis of oligomeric compounds and compositions that can be administered to reduce the activity of SARS virus in vivo or in vitro, to prevent or treat SARS virus-associated disease, to detect AARS virus, and to diagnose SARS virus-associated diseases.
 ## <h2 id="7">重要事件与时间点</h2>
 信息来源：[人民网-北京抗非典大事记](http://www.people.com.cn/GB/paper2515/9692/893052.html)、[维基百科-非典事件](https://zh.wikipedia.org/wiki/SARS%E4%BA%8B%E4%BB%B6)
 1. `2003年3月6日`北京接报第一例输入性非典病例
