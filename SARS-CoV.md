@@ -106,19 +106,21 @@ SARS冠状病毒满足了科赫的假设，从而确认其为病原体。
 **论文概要**：分析了61个SARS冠状病毒基因组序列，它们分别来自SARS流行的早期、中期和晚期，以及棕榈果子狸的两个病毒序列。每个阶段的基因型特征被发现，最早的基因型与动物sars样冠状病毒相似。在流行病开始和结束时，在Orf8区域都观察到大量的缺失。病毒基因组的中性突变率是恒定的，而编码序列的氨基酸取代率在流行过程中减慢。穗蛋白对正选择压力表现出最强的初始反应，随后是纯化选择和最终稳定。  
 
 ### <h3 id="6.2">重大专利</h3>
-1. [注射用双黄连在制备用于治疗严重急性呼吸道综合症的药物中的应用](http://pss-system.cnipa.gov.cn/sipopublicsearch/patentsearch/showViewList-jumpToView.shtml)  
+1. [注射用双黄连在制备用于治疗严重急性呼吸道综合症的药物中的应用](http://www.wanfangdata.com.cn/details/detail.do?_type=patent&id=CN03128724.7)  
 专利号：CN1159060C
-2. [苦胆草抗肺纤维化的应用](http://pss-system.cnipa.gov.cn/sipopublicsearch/patentsearch/showViewList-jumpToView.shtml)  
+2. [苦胆草抗肺纤维化的应用](http://www.wanfangdata.com.cn/details/detail.do?_type=patent&id=CN200610010804.5)  
 专利号：CN100431572C
-3. [用于治疗和/或缓解SARS及类SARS综合症的组合物](http://pss-system.cnipa.gov.cn/sipopublicsearch/patentsearch/showViewList-jumpToView.shtml)  
+3. [用于治疗和/或缓解SARS及类SARS综合症的组合物](http://www.wanfangdata.com.cn/details/detail.do?_type=patent&id=CN03157129.8)  
 专利号：CN1323707C
-4. [Compositions and methods for the treatment of severe acute respiratory syndrome (sars)](https://patents.google.com/patent/WO2005020885A2)  
+4. [Compositions and methods for the treatment of severe acute respiratory syndrome (sars)](http://xueshu.baidu.com/usercenter/paper/show?paperid=f2d50bada55d48892e73d7ef773f32cb&site=xueshu_se&hitarticle=1)  
 Patent Number: WO2005020885A2
-5. [Compositions Against Sars-Coronavirus and Uses Thereof](https://patents.google.com/patent/US20080014204)  
+5. [Compositions Against Sars-Coronavirus and Uses Thereof](http://xueshu.baidu.com/usercenter/paper/show?paperid=5f420bab60dba94041bb02361c4ca4ae&site=xueshu_se&hitarticle=1)  
 Patent Number: US20080014204A1
-## <h2 id="7">重要新闻报道</h2>
-1. 2003年3月12日  世界卫生组织发布费电全球预警
-2. 2003年4月15日  科研机构完成sars的全基因组序列测定
-3. 2003年5月  疑似病例不在基本不再增长，北京新增降至个位数
-4. 2003年6月15日  中国实现确诊病例、疑似病例0增长
-5. 2003年7月13日  全球患者、疑似患者不再增长
+## <h2 id="7">重要事件与时间点</h2>
+信息来源：[人民网-北京抗非典大事记](http://www.people.com.cn/GB/paper2515/9692/893052.html)、[维基百科-非典事件](https://zh.wikipedia.org/wiki/SARS%E4%BA%8B%E4%BB%B6)
+1. `2003年3月6日`北京接报第一例输入性非典病例
+2. `2003年3月12日`世界卫生组织发布费电全球预警
+2. `2003年4月15日`科研机构完成sars的全基因组序列测定
+3. `2003年5月19日`疑似病例不在基本不再增长，北京新增降至个位数
+4. `2003年6月15日`中国实现确诊病例、疑似病例0增长
+5. `2003年7月13日`全球患者、疑似患者不再增长
