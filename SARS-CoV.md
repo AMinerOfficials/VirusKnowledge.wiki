@@ -70,7 +70,7 @@ SARS冠状病毒满足了科赫的假设，从而确认其为病原体。
 ## <h2 id="6">学术突破</h2>
 ### <h3 id="6.1">重要论文</h3>
 1. [Angiotensin-converting enzyme 2 is a functional receptor for the SARS coronavirus](https://www.aminer.cn/pub/53e9b8ccb7602d97044abc15/angiotensin-converting-enzyme-is-a-functional-receptor-for-the-sars-coronavirus)  
-发表时间：2003  
+发表时间：2003年  
 **论文概要**：冠状病毒(包括导致严重急性呼吸综合征(SARS)的冠状病毒)的峰值蛋白与细胞受体结合，介导目标细胞的感染。在此，我们鉴定了一种金属肽酶，血管紧张素转换酶2 (ACE2)，从SARS冠状病毒(SARS- cov)许可的Vero E6细胞中分离出来，它能有效地结合SARS- cov S蛋白的S1区域。我们发现，一种可溶形式的ACE2，但不是相关的酶ACE1，阻断了S1区域与Vero E6细胞的联系。转染ACE2而未转染人免疫缺陷病毒1受体的293T细胞与表达S蛋白的细胞形成多核合胞体。此外，SARS-CoV在转染ace2而非模拟转染293T细胞上有效复制。最后，抗ace2而非抗ace1抗体阻断了病毒在Vero E6细胞上的复制。我们的数据表明ACE2是SARS-CoV的功能受体。  
 
 2. [Coronavirus Main Proteinase (3CLpro) Structure: Basis for Design of Anti-SARS Drugs](https://www.aminer.cn/pub/53e99bc6b7602d970246efa7/coronavirus-main-proteinase-clpro-structure-basis-for-design-of-anti-sars-drugs)  
