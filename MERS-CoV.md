@@ -1,6 +1,6 @@
 # MERS-CoV
 
-`2020.02.13 Acher Wang 编辑`
+`2020.02.20 Acher Wang 编辑`
 
 # 导读
 
