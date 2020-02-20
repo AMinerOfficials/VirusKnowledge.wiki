@@ -107,13 +107,13 @@ SARS冠状病毒满足了科赫的假设，从而确认其为病原体。
 
 ### <h3 id="6.2">重大专利</h3>
 1. [注射用双黄连在制备用于治疗严重急性呼吸道综合症的药物中的应用](http://www.wanfangdata.com.cn/details/detail.do?_type=patent&id=CN03128724.7)  
-专利号：CN1159060C  
+专利号：CN03128724.7  
 摘要：本发明公开了一种注射用双黄连药物新用途，即注射用双黄连对由冠状病毒引起的严重急性呼吸道综合症(急性传染性非典型肺炎即SARS)具有明确的治疗效果，可用于该病的治疗。
 2. [苦胆草抗肺纤维化的应用](http://www.wanfangdata.com.cn/details/detail.do?_type=patent&id=CN200610010804.5)  
-专利号：CN100431572C  
+专利号：CN200610010804.5  
 摘要：苦胆草抗肺纤维化的应用，本发明属于含有有机有效成分的医药配制品。SARS患者在疾病晚期出现的病理变化与肺纤维化的主要病理特点胶原纤维增生、肺间质纤维化等相一致。苦胆草是一种来源广、毒副作用少的常用中草药，临床上常用于治疗多种感染性疾病。本发明是用苦胆草作为治疗SARS及抗肺纤维化的药物。本发明动物药理学实验表明，苦胆草有较好的抗肺纤维化的药理学作用，能减轻BLMA5诱导的肺纤维化，降低肺纤维化程度，对临床治疗SARS及肺纤维化提供了可选用的药物。
 3. [用于治疗和/或缓解SARS及类SARS综合症的组合物](http://www.wanfangdata.com.cn/details/detail.do?_type=patent&id=CN03157129.8)  
-专利号：CN1323707C  
+专利号：CN03157129.8  
 摘要：本发明涉及一种组合物含有下列成分的组合物或提取物：杏仁5-15克，川朴5-15克，生薏仁5-30克，滑石10-30克，白通草10-30克，白叩10-20克，半夏5-15克，竹叶5-30克，茵陈10-30克，藿香10-20克，川贝5-30克，陈皮5-30克，白芷5-20克及生蒲黄5-30克，及其在治疗和/或缓解严重急性呼吸道综合症(SARS和/或也称为传染性非典型肺炎)及类SARS综合症中的用途。
 4. [Compositions and methods for the treatment of severe acute respiratory syndrome (sars)](http://xueshu.baidu.com/usercenter/paper/show?paperid=f2d50bada55d48892e73d7ef773f32cb&site=xueshu_se&hitarticle=1)  
 Patent Number: WO2005020885A2  
