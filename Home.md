@@ -10,11 +10,11 @@
 ## [冠状病毒](#2)
   - [2019年新型冠状病毒（COVID-19）](https://github.com/AMinerOfficials/VirusKnowledge/wiki/2019COVID_19)
   - [2012年MERS病毒（MERS-CoV）](https://github.com/AMinerOfficials/VirusKnowledge/wiki/MERS-CoV)
-  - [2005年冠状病毒（HCoV-HKU1）](https://github.com/AMinerOfficials/VirusKnowledge/wiki/HCoV-HKU1)
-  - [2004年冠状病毒（HCoV-NL63）](https://github.com/AMinerOfficials/VirusKnowledge/wiki/HCoV-NL63)
+  - [2005年冠状病毒（HCoV-HKU1）](https://github.com/AMinerOfficials/VirusKnowledge/wiki/HCoV_HKU1)
+  - [2004年冠状病毒（HCoV-NL63）](https://github.com/AMinerOfficials/VirusKnowledge/wiki/HCoV_NL63)
   - [2003年SARS病毒（SARS-CoV）](https://github.com/AMinerOfficials/VirusKnowledge/wiki/SARS-CoV)
-  - [1967年冠状病毒（HCoV-OC43）](https://github.com/AMinerOfficials/VirusKnowledge/wiki/HCoV-OC43)
-  - [1965年冠状病毒（HCoV-229E）](https://github.com/AMinerOfficials/VirusKnowledge/wiki/HCoV-229E)
+  - [1967年冠状病毒（HCoV-OC43）](https://github.com/AMinerOfficials/VirusKnowledge/wiki/HCoV_OC43)
+  - [1965年冠状病毒（HCoV-229E）](https://github.com/AMinerOfficials/VirusKnowledge/wiki/HCoV_229E)
 
 ## [甲型流感病毒](#3)
   - [2009年流感病毒H1N1](https://github.com/AMinerOfficials/VirusKnowledge/wiki/H1N1)
@@ -46,11 +46,11 @@
 
   - [2019年新型冠状病毒（COVID-19）](https://github.com/AMinerOfficials/VirusKnowledge/wiki/2019COVID_19)
   - [2012年MERS病毒（MERS-CoV）](https://github.com/AMinerOfficials/VirusKnowledge/wiki/MERS-CoV)
-  - [2005年冠状病毒（HCoV-HKU1）](https://github.com/AMinerOfficials/VirusKnowledge/wiki/HCoV-HKU1)
-  - [2004年冠状病毒（HCoV-NL63）](https://github.com/AMinerOfficials/VirusKnowledge/wiki/HCoV-NL63)
+  - [2005年冠状病毒（HCoV-HKU1）](https://github.com/AMinerOfficials/VirusKnowledge/wiki/HCoV_HKU1)
+  - [2004年冠状病毒（HCoV-NL63）](https://github.com/AMinerOfficials/VirusKnowledge/wiki/HCoV_NL63)
   - [2003年SARS病毒（SARS-CoV）](https://github.com/AMinerOfficials/VirusKnowledge/wiki/SARS-CoV)
-  - [1967年冠状病毒（HCoV-OC43）](https://github.com/AMinerOfficials/VirusKnowledge/wiki/HCoV-OC43)
-  - [1965年冠状病毒（HCoV-229E）](https://github.com/AMinerOfficials/VirusKnowledge/wiki/HCoV-229E)
+  - [1967年冠状病毒（HCoV-OC43）](https://github.com/AMinerOfficials/VirusKnowledge/wiki/HCoV_OC43)
+  - [1965年冠状病毒（HCoV-229E）](https://github.com/AMinerOfficials/VirusKnowledge/wiki/HCoV_229E)
 
 ## <h2 id="3">甲型流感病毒</h2>
 
