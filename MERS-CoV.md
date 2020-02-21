@@ -88,6 +88,12 @@
 2、陆路  
 [百度百科](https://baike.baidu.com/item/%E9%99%86%E8%B7%AF/22422528#viewPageContent), [AMiner主页](https://www.aminer.cn/profile/lu-lu/53f557b0dabfae3563f804e1)  
 陆路，男，1982年2月生，江苏徐州人。武汉大学生物学基地班学士，清华大学生物学博士，美国纽约血液中心LFK研究所博士后。复旦大学基础医学院病原生物系暨医学分子病毒学教育部/卫健委重点实验室研究员，博士生导师。2011年作为复旦大学引进人才任副研究员，青年PI，2014年任研究员。  
+  
+3、杨贝  
+[AMiner主页](https://www.aminer.cn/profile/lu-lu/53f557b0dabfae3563f804e1)  
+* [免疫化学研究所杨贝团队与合作者共同揭示特殊转录激活分子机制](http://www.shanghaitech.edu.cn/2020/0103/c1001a49550/page.htm)  
+* [上海科技大学杨贝/Wilson研究团队与合作者研发出具有广谱抗人冠状病毒活性的多肽类融合抑制剂](http://www.shanghaitech.edu.cn/2019/0411/c1001a41487/page.htm)  
+  
 
 ### <h3 id="6.1">重要论文</h3>
 1. [Middle East respiratory syndrome coronavirus in dromedary camels: an outbreak investigation](https://www.aminer.cn/pub/55a5fcc165cead59c8321d85/middle-east-respiratory-syndrome-coronavirus-in-dromedary-camels-an-outbreak-investigation)  
