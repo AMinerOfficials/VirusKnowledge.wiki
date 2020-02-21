@@ -1,7 +1,5 @@
 # MERS-CoV
 
-`2020.02.20 Acher Wang 编辑`
-
 # 导读
 
 >「MERS病毒」（Middle East Respiratory Syndrome）是一种新型的冠状病毒，这种病毒已经被命名为中东呼吸综合症冠状病毒，大多数MERS病毒感染病例发生在沙特。
