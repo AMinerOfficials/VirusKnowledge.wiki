@@ -25,6 +25,7 @@
   - [杰出贡献团队](#5.2)
 - [学术突破](#6)
   - [杰出贡献团队](#6.3)
+  - [学者信息](#6.4)
   - [重要论文](#6.1)
   - [重大专利](#6.2)
 - [重要新闻报道](#7)
@@ -80,7 +81,7 @@
 2. [上海科技大学免疫化学研究所杨贝、IanA.Wilson研究团队](https://news.fudan.edu.cn/2019/1018/c1240a102192/page.htm)
     - 合作研发出具有广谱抗人冠状病毒活性的多肽类融合抑制剂
 
-### <h3 id="6.3">学者信息</h3>
+### <h3 id="6.4">学者信息</h3>
 1、姜世博  
 [百度百科](https://baike.baidu.com/item/%E5%A7%9C%E4%B8%96%E5%8B%83/6898304?fr=aladdin), [AMiner主页](https://www.aminer.cn/profile/shibo-jiang/53f46ca4dabfaedd74e82cdc)  
 姜世勃教授，博士生导师、复旦大学病原微生物研究所所长。国际抗艾滋病药物和杀微生物剂研究的知名专家，国际抗病毒研究学会、国际艾滋病学会、美国微生物学会、美洲华人生物科学学会会员，国际顶尖医学杂志The Lancet编辑顾问，Retrovirology、PloS ONE、Microbes and Infection、Emerging Microbes and Infection、The Open AIDS Journal杂志编辑委员会成员， Current Pharmaceutical Design杂志执行客座编辑，美国健康研究院（NIH）、香港研究资助局（RGC）、中国自然科学基金会（NSFC）、加拿大健康研究院（CIHR）、新加坡科学技术研究局（A*STAR）评审委员。  
