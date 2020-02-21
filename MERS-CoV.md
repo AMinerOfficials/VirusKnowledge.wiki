@@ -81,9 +81,13 @@
     - 合作研发出具有广谱抗人冠状病毒活性的多肽类融合抑制剂
 
 ### <h3 id="6.3">学者信息</h3>
-1. 姜世博  
+1、姜世博  
 [百度百科](https://baike.baidu.com/item/%E5%A7%9C%E4%B8%96%E5%8B%83/6898304?fr=aladdin), [AMiner主页](https://www.aminer.cn/profile/shibo-jiang/53f46ca4dabfaedd74e82cdc)  
-姜世勃教授，博士生导师、复旦大学病原微生物研究所所长。国际抗艾滋病药物和杀微生物剂研究的知名专家，国际抗病毒研究学会、国际艾滋病学会、美国微生物学会、美洲华人生物科学学会会员，国际顶尖医学杂志The Lancet编辑顾问，Retrovirology、PloS ONE、Microbes and Infection、Emerging Microbes and Infection、The Open AIDS Journal杂志编辑委员会成员， Current Pharmaceutical Design杂志执行客座编辑，美国健康研究院（NIH）、香港研究资助局（RGC）、中国自然科学基金会（NSFC）、加拿大健康研究院（CIHR）、新加坡科学技术研究局（A*STAR）评审委员。
+姜世勃教授，博士生导师、复旦大学病原微生物研究所所长。国际抗艾滋病药物和杀微生物剂研究的知名专家，国际抗病毒研究学会、国际艾滋病学会、美国微生物学会、美洲华人生物科学学会会员，国际顶尖医学杂志The Lancet编辑顾问，Retrovirology、PloS ONE、Microbes and Infection、Emerging Microbes and Infection、The Open AIDS Journal杂志编辑委员会成员， Current Pharmaceutical Design杂志执行客座编辑，美国健康研究院（NIH）、香港研究资助局（RGC）、中国自然科学基金会（NSFC）、加拿大健康研究院（CIHR）、新加坡科学技术研究局（A*STAR）评审委员。  
+  
+2、陆路  
+[百度百科](https://baike.baidu.com/item/%E9%99%86%E8%B7%AF/22422528#viewPageContent), [AMiner主页](https://www.aminer.cn/profile/lu-lu/53f557b0dabfae3563f804e1)  
+陆路，男，1982年2月生，江苏徐州人。武汉大学生物学基地班学士，清华大学生物学博士，美国纽约血液中心LFK研究所博士后。复旦大学基础医学院病原生物系暨医学分子病毒学教育部/卫健委重点实验室研究员，博士生导师。2011年作为复旦大学引进人才任副研究员，青年PI，2014年任研究员。  
 
 ### <h3 id="6.1">重要论文</h3>
 1. [Middle East respiratory syndrome coronavirus in dromedary camels: an outbreak investigation](https://www.aminer.cn/pub/55a5fcc165cead59c8321d85/middle-east-respiratory-syndrome-coronavirus-in-dromedary-camels-an-outbreak-investigation)  
