@@ -94,6 +94,10 @@
 * [免疫化学研究所杨贝团队与合作者共同揭示特殊转录激活分子机制](http://www.shanghaitech.edu.cn/2020/0103/c1001a49550/page.htm)  
 * [上海科技大学杨贝/Wilson研究团队与合作者研发出具有广谱抗人冠状病毒活性的多肽类融合抑制剂](http://www.shanghaitech.edu.cn/2019/0411/c1001a41487/page.htm)  
   
+4、Ian A. Wilson  
+[AMiner主页](https://www.aminer.cn/profile/ian-a-wilson/5434d125dabfaebba586b479)  
+伊恩·威尔逊博士获得爱丁堡大学生物化学学士学位和哲学博士学位。在牛津大学的分子生物物理学，并在哈佛大学做博士后研究。威尔逊博士自1982年起担任斯克里普斯研究所(Scripps Research Institute)教授，结构生物学汉森教授，结构与计算生物学整合系系主任。他的实验室专注于免疫识别，特别是病原体是如何被适应性和先天免疫系统识别的。从2000年到2016年，威尔逊博士还领导了结构基因组学联合中心(JCSG)。JCSG开创了高通量结构研究的新方法，包括x射线和核磁共振，并在NIH NIGMS蛋白质结构计划中确定了1600个新结构。威尔逊博士是英国皇家学会会员、爱丁堡皇家学会通讯会员、美国艺术与科学学会会员、牛津大学圣体学院荣誉会员，并于2000年获得牛津大学哲学博士学位。他是《科学》杂志评论编辑的统计委员会成员，《细胞》杂志的编辑委员会成员，以及Keystone专题讨论会的董事会成员。他发表了680多篇论文。研究兴趣威尔逊博士的实验室专注于通过适应性和先天免疫系统识别微生物病原体。他的实验室已经确定了许多不同免疫受体的晶体结构，包括带有多种抗原的抗体(>250)、MHC I类和II类复合物、CD1、T细胞受体、细胞因子受体、Toll样受体(TLRs)、可变淋巴细胞受体(VLRs)和其他关键模式识别受体。他目前的研究重点是通过人类广泛中和抗体与病毒抗原相互作用的结构特征，特别是针对HIV‐1、流感病毒和HCV，来确定病毒病原体的易损性位点。他的实验室最近还测定了HIV-1 gp140包膜和HCV E2表面糖蛋白的晶体结构，以及新出现的流感病毒的血凝素糖蛋白，包括H1、H5、H6、H7和H10亚型。一个相关的研究重点是了解禽流感和其他人畜共患流感病毒如何适应人类宿主并通过改变其受体特异性跨越物种屏障的结构基础。这些项目的主要驱动力和目标是基于结构的新疫苗和疗法设计。  
+  
 
 ### <h3 id="6.1">重要论文</h3>
 1. [Middle East respiratory syndrome coronavirus in dromedary camels: an outbreak investigation](https://www.aminer.cn/pub/55a5fcc165cead59c8321d85/middle-east-respiratory-syndrome-coronavirus-in-dromedary-camels-an-outbreak-investigation)  
